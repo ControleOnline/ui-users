@@ -1,0 +1,23 @@
+{
+  "version": "1.0.52",
+  "rc": 1,
+  "branch": "rc/1.0.52-rc.1",
+  "baseMaster": "71cdeb5aeedc464cb1c1a56fa71cf90711a0b271",
+  "baseTag": "v1.0.51",
+  "tasks": [
+    10
+  ],
+  "taskRepository": "ControleOnline/ui-users",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-users": "0cc43c4eed54bf7bede84b90b0258099904d6e9a"
+  },
+  "integration": [
+    { "task": 10, "source": "task-10", "sourceSha": "0cc43c4eed54bf7bede84b90b0258099904d6e9a", "rcMergeSha": "a46ba81327190d2acae07607530b8418997df1de" }
+  ],
+  "sources": {
+    "master (v1.0.51)": "71cdeb5aeedc464cb1c1a56fa71cf90711a0b271",
+    "staging (before promotion)": "d6a172ac0756909364e37669dae0735aeab8b73d",
+    "dev": "5a262f75b7ffe97635fd6c4e361bf944d653b298"
+  }
+}
